@@ -293,6 +293,9 @@
   .top-4 {
     top: calc(var(--spacing) * 4);
   }
+  .top-10 {
+    top: calc(var(--spacing) * 10);
+  }
   .top-\[18px\] {
     top: 18px;
   }
@@ -704,6 +707,9 @@
   .min-h-\[92svh\] {
     min-height: 92svh;
   }
+  .min-h-\[132px\] {
+    min-height: 132px;
+  }
   .min-h-\[190px\] {
     min-height: 190px;
   }
@@ -821,6 +827,9 @@
   .w-\[96vw\] {
     width: 96vw;
   }
+  .w-\[230\%\] {
+    width: 230%;
+  }
   .w-auto {
     width: auto;
   }
@@ -880,6 +889,9 @@
   }
   .flex-1 {
     flex: 1;
+  }
+  .flex-auto {
+    flex: auto;
   }
   .shrink-0 {
     flex-shrink: 0;
@@ -956,10 +968,6 @@
     --tw-scale-x: 125%;
     --tw-scale-y: 125%;
     --tw-scale-z: 125%;
-    scale: var(--tw-scale-x) var(--tw-scale-y);
-  }
-  .-scale-x-100 {
-    --tw-scale-x: calc(100% * -1);
     scale: var(--tw-scale-x) var(--tw-scale-y);
   }
   .scale-\[1\.04\] {
@@ -1333,6 +1341,12 @@
     border-color: color-mix(in srgb, #171717 20%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       border-color: color-mix(in oklab, var(--color-ink) 20%, transparent);
+    }
+  }
+  .border-ink\/30 {
+    border-color: color-mix(in srgb, #171717 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-ink) 30%, transparent);
     }
   }
   .border-line {
@@ -1807,9 +1821,6 @@
   .object-cover {
     object-fit: cover;
   }
-  .object-right {
-    object-position: right;
-  }
   .p-1 {
     padding: var(--spacing);
   }
@@ -1915,12 +1926,6 @@
   .py-16 {
     padding-block: calc(var(--spacing) * 16);
   }
-  .py-20 {
-    padding-block: calc(var(--spacing) * 20);
-  }
-  .py-24 {
-    padding-block: calc(var(--spacing) * 24);
-  }
   .py-px {
     padding-block: 1px;
   }
@@ -1948,14 +1953,11 @@
   .pt-10 {
     padding-top: calc(var(--spacing) * 10);
   }
+  .pt-12 {
+    padding-top: calc(var(--spacing) * 12);
+  }
   .pt-16 {
     padding-top: calc(var(--spacing) * 16);
-  }
-  .pt-20 {
-    padding-top: calc(var(--spacing) * 20);
-  }
-  .pt-28 {
-    padding-top: calc(var(--spacing) * 28);
   }
   .pt-32 {
     padding-top: calc(var(--spacing) * 32);
@@ -1995,6 +1997,9 @@
   }
   .pb-10 {
     padding-bottom: calc(var(--spacing) * 10);
+  }
+  .pb-12 {
+    padding-bottom: calc(var(--spacing) * 12);
   }
   .pb-16 {
     padding-bottom: calc(var(--spacing) * 16);
@@ -2093,6 +2098,9 @@
   .text-\[11px\] {
     font-size: 11px;
   }
+  .text-\[12\.5px\] {
+    font-size: 12.5px;
+  }
   .text-\[13px\] {
     font-size: 13px;
   }
@@ -2120,11 +2128,11 @@
   .text-\[clamp\(2\.8rem\,8vw\,7\.2rem\)\] {
     font-size: clamp(2.8rem, 8vw, 7.2rem);
   }
-  .text-\[clamp\(3\.4rem\,6\.4vw\,5\.8rem\)\] {
-    font-size: clamp(3.4rem, 6.4vw, 5.8rem);
-  }
   .text-\[clamp\(3\.6rem\,13vw\,11\.5rem\)\] {
     font-size: clamp(3.6rem, 13vw, 11.5rem);
+  }
+  .text-\[clamp\(3rem\,6\.4vw\,5\.8rem\)\] {
+    font-size: clamp(3rem, 6.4vw, 5.8rem);
   }
   .text-\[clamp\(3rem\,7vw\,6rem\)\] {
     font-size: clamp(3rem, 7vw, 6rem);
@@ -3038,6 +3046,11 @@
       transition-property: none;
     }
   }
+  @media (width >= 390px) {
+    .min-\[390px\]\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
+    }
+  }
   @media (width >= 40rem) {
     .sm\:top-4 {
       top: calc(var(--spacing) * 4);
@@ -3284,6 +3297,10 @@
       font-size: var(--text-lg);
       line-height: var(--tw-leading, var(--text-lg--line-height));
     }
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
     .sm\:text-xl {
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
@@ -3300,6 +3317,12 @@
     }
   }
   @media (width >= 48rem) {
+    .md\:inset-0 {
+      inset: 0px;
+    }
+    .md\:top-0 {
+      top: 0px;
+    }
     .md\:col-span-5 {
       grid-column: span 5 / span 5;
     }
@@ -3311,6 +3334,9 @@
     }
     .md\:mt-5 {
       margin-top: calc(var(--spacing) * 5);
+    }
+    .md\:mt-8 {
+      margin-top: calc(var(--spacing) * 8);
     }
     .md\:mt-16 {
       margin-top: calc(var(--spacing) * 16);
@@ -3348,8 +3374,14 @@
     .md\:h-\[calc\(100svh-124px\)\] {
       height: calc(100svh - 124px);
     }
+    .md\:h-full {
+      height: 100%;
+    }
     .md\:min-h-0 {
       min-height: 0px;
+    }
+    .md\:min-h-\[220px\] {
+      min-height: 220px;
     }
     .md\:min-h-\[560px\] {
       min-height: 560px;
@@ -3359,6 +3391,12 @@
     }
     .md\:min-h-\[760px\] {
       min-height: 760px;
+    }
+    .md\:w-full {
+      width: 100%;
+    }
+    .md\:max-w-full {
+      max-width: 100%;
     }
     .md\:max-w-none {
       max-width: none;
@@ -3417,13 +3455,14 @@
     .md\:gap-16 {
       gap: calc(var(--spacing) * 16);
     }
-    .md\:border-r {
-      border-right-style: var(--tw-border-style);
-      border-right-width: 1px;
+    .md\:object-cover {
+      object-fit: cover;
     }
-    .md\:border-b-0 {
-      border-bottom-style: var(--tw-border-style);
-      border-bottom-width: 0px;
+    .md\:object-right {
+      object-position: right;
+    }
+    .md\:p-7 {
+      padding: calc(var(--spacing) * 7);
     }
     .md\:p-10 {
       padding: calc(var(--spacing) * 10);
@@ -3433,9 +3472,6 @@
     }
     .md\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
-    }
-    .md\:px-8 {
-      padding-inline: calc(var(--spacing) * 8);
     }
     .md\:px-14 {
       padding-inline: calc(var(--spacing) * 14);
@@ -3543,13 +3579,6 @@
       --tw-ease: cubic-bezier(.65,0,.2,1);
       transition-timing-function: cubic-bezier(.65,0,.2,1);
     }
-    .md\:first\:pl-0:first-child {
-      padding-left: 0px;
-    }
-    .md\:last\:border-r-0:last-child {
-      border-right-style: var(--tw-border-style);
-      border-right-width: 0px;
-    }
   }
   @media (width >= 64rem) {
     .lg\:sticky {
@@ -3647,9 +3676,6 @@
     }
     .lg\:grid-cols-\[1fr_1fr\] {
       grid-template-columns: 1fr 1fr;
-    }
-    .lg\:grid-cols-\[1fr_auto\] {
-      grid-template-columns: 1fr auto;
     }
     .lg\:grid-cols-\[minmax\(0\,1\.5fr\)_minmax\(0\,1fr\)\] {
       grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
