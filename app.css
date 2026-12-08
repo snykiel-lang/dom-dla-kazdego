@@ -395,14 +395,14 @@
   .z-50 {
     z-index: 50;
   }
-  .z-\[90\] {
-    z-index: 90;
-  }
   .z-\[100\] {
     z-index: 100;
   }
   .z-\[120\] {
     z-index: 120;
+  }
+  .order-last {
+    order: 9999;
   }
   .col-span-2 {
     grid-column: span 2 / span 2;
@@ -442,9 +442,6 @@
   }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
-  }
-  .mt-2\.5 {
-    margin-top: calc(var(--spacing) * 2.5);
   }
   .mt-3 {
     margin-top: calc(var(--spacing) * 3);
@@ -578,9 +575,6 @@
   .h-0\.5 {
     height: calc(var(--spacing) * 0.5);
   }
-  .h-1 {
-    height: var(--spacing);
-  }
   .h-1\.5 {
     height: calc(var(--spacing) * 1.5);
   }
@@ -685,9 +679,6 @@
   }
   .max-h-\[72vh\] {
     max-height: 72vh;
-  }
-  .max-h-\[85vh\] {
-    max-height: 85vh;
   }
   .max-h-\[92vh\] {
     max-height: 92vh;
@@ -1026,6 +1017,9 @@
   }
   .grid-flow-col {
     grid-auto-flow: column;
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
   }
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1446,12 +1440,6 @@
     background-color: color-mix(in srgb, #000 30%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-black) 30%, transparent);
-    }
-  }
-  .bg-black\/40 {
-    background-color: color-mix(in srgb, #000 40%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-black) 40%, transparent);
     }
   }
   .bg-black\/45 {
@@ -2235,6 +2223,9 @@
   .tracking-wide {
     --tw-tracking: var(--tracking-wide);
     letter-spacing: var(--tracking-wide);
+  }
+  .\[overflow-wrap\:anywhere\] {
+    overflow-wrap: anywhere;
   }
   .whitespace-nowrap {
     white-space: nowrap;
@@ -3323,6 +3314,12 @@
     .md\:top-0 {
       top: 0px;
     }
+    .md\:order-none {
+      order: 0;
+    }
+    .md\:col-span-1 {
+      grid-column: span 1 / span 1;
+    }
     .md\:col-span-5 {
       grid-column: span 5 / span 5;
     }
@@ -3551,6 +3548,9 @@
     .md\:text-\[clamp\(2rem\,3\.3vw\,3\.4rem\)\] {
       font-size: clamp(2rem, 3.3vw, 3.4rem);
     }
+    .md\:whitespace-nowrap {
+      white-space: nowrap;
+    }
     .md\:opacity-0 {
       opacity: 0%;
     }
@@ -3616,6 +3616,9 @@
     }
     .lg\:hidden {
       display: none;
+    }
+    .lg\:inline {
+      display: inline;
     }
     .lg\:aspect-\[5\/4\] {
       aspect-ratio: 5/4;
